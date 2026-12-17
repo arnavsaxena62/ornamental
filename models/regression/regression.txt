@@ -1,0 +1,20 @@
+Linear Regression (OLS)
+Ridge, Lasso, Elastic Net
+Polynomial Regression
+Bayesian Linear Regression
+Quantile Regression
+Huber / RANSAC / Theil-Sen (robust regression)
+Generalized Linear Models (Poisson, Gamma, Tweedie)
+Generalized Additive Models (GAM)
+Support Vector Regression (SVR)
+K-Nearest Neighbors Regressor
+Decision Tree Regressor
+Random Forest Regressor
+Gradient Boosting Regressor (GBM, XGBoost, LightGBM, CatBoost)
+AdaBoost Regressor
+Extra Trees Regressor
+Gaussian Process Regression
+Neural network regressors (MLP, CNN, RNN/LSTM, Transformers for time series)
+Isotonic Regression
+Partial Least Squares (PLS), Principal Component Regression
+Time series: ARIMA, SARIMA, Prophet, Exponential Smoothing

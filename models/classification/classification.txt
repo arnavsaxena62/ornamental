@@ -1,0 +1,20 @@
+Logistic Regression
+Naive Bayes (Gaussian, Multinomial, Bernoulli)
+K-Nearest Neighbors
+Support Vector Machine (SVM)
+Decision Tree
+Random Forest
+Extra Trees
+Gradient Boosting (GBM, XGBoost, LightGBM, CatBoost)
+AdaBoost
+Bagging Classifier
+Stacking and Voting ensembles
+Linear and Quadratic Discriminant Analysis (LDA, QDA)
+Perceptron, SGD Classifier
+Gaussian Process Classifier
+Neural networks (MLP, CNN, RNN/LSTM, Transformers)
+Ridge Classifier
+Passive Aggressive Classifier
+Nearest Centroid
+Hidden Markov Models (sequence classification)
+Conditional Random Fields (sequence labeling)

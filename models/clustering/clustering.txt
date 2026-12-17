@@ -1,0 +1,19 @@
+K-Means, Mini-Batch K-Means, K-Means++
+K-Medoids (PAM)
+Fuzzy C-Means
+Hierarchical / Agglomerative (single, complete, average, Ward linkage)
+Divisive clustering
+BIRCH
+DBSCAN
+OPTICS
+HDBSCAN
+Mean Shift
+Affinity Propagation
+Spectral Clustering
+Gaussian Mixture Models (EM)
+Bayesian Gaussian Mixture / Dirichlet Process
+CLARA / CLARANS
+CURE
+Self-Organizing Maps
+Subspace clustering (CLIQUE, PROCLUS)
+Deep clustering (autoencoder based, DEC)
